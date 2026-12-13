@@ -5,7 +5,7 @@ Our Claude Code setup: the working rules (with token budgets), settings, habits,
 ## Install (Windows)
 You need Claude Code, Git, Node.js 18+, Python 3.10+ and ffmpeg.
 ```
-git clone <this repo>
+git clone https://github.com/ensdomain/claude-workflow
 cd claude-workflow
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
