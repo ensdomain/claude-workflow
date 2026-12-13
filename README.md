@@ -17,6 +17,7 @@ For `reverse-video`'s one-time Python setup, see its README in `~/.claude/skills
 |---|---|
 | `claude/CLAUDE.md` | The 12 rules Claude follows in every project |
 | `claude/settings.json` | Model, effort and permission mode |
+| `memory-starter/` | Our general lessons as ready-made memories (installed for you) |
 | `WORKFLOW.md` | How to work with Claude without burning tokens, memory, how to build things |
 | `video/` | Video engine and style rules |
 

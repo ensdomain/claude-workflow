@@ -1,0 +1,6 @@
+- [Verify real success](verify-real-success.md) — "done" = checked outcome, not a status flag/receipt/exit code
+- [Approve before expensive](approve-before-expensive.md) — still/mockup/plan first, then render/deploy
+- [Honest claims](honest-claims.md) — no overclaiming; name what's still weak, with evidence
+- [Secrets never in chat](secrets-never-in-chat.md) — keys only in .env; scan before push; rotate pasted keys
+- [Move forward](move-forward.md) — don't rework approved parts unless asked
+- [No AI slop art](no-ai-slop-art.md) — code-drawn consistent cast; no glow

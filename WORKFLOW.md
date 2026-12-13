@@ -14,8 +14,14 @@ This page covers the habits around the rules.
   You can also lower the effort in `~/.claude/settings.json` (`"effortLevel": "medium"`).
 - Don't paste huge logs. Paste the error lines.
 
-## Memory
+## Memory (and why it stays cheap)
 Claude keeps notes between chats in `~/.claude/projects/<project>/memory/`.
+- `MEMORY.md` is the index: one line per memory. It loads at the start of every chat, so keep it short.
+- Each fact lives in its own small file, which is only opened when it's relevant. That's what keeps memory from burning tokens.
+- The installer adds a starter set of our lessons (`memory-starter/`) to your main work folder.
+  For another folder, open Claude there and say "copy the memories from claude-workflow/memory-starter into your memory".
+- Delete or fix wrong memories: say "forget that ..." or "update the memory about ...".
+- Keep `CLAUDE.md` under ~200 lines. Past that, Claude starts skipping rules.
 - Say "remember that ..." for anything it should know next time: a preference, a decision, a lesson.
 - Corrections stick best when you give the reason ("no glow, it looks cheap").
 - Never put passwords or API keys in memory or chat. Keys go in a `.env` file.
