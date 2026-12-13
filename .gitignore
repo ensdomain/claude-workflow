@@ -1,0 +1,12 @@
+.env
+*.env
+node_modules/
+out/
+public/
+teardowns/
+__pycache__/
+.venv/
+*.mp4
+*.mp3
+*.wav
+fal_spend.json

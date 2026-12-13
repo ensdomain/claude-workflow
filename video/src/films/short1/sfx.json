@@ -1,0 +1,265 @@
+{
+ "_doc": "Short1 sfx (reused clean library).",
+ "events": [
+  {
+   "s": "swell",
+   "at": {
+    "w": "You",
+    "n": 0,
+    "off": 0
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "kaching",
+   "at": {
+    "w": "five-trillion-dollar",
+    "n": 0,
+    "off": 0
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "applause",
+   "at": {
+    "w": "You",
+    "n": 0,
+    "off": 0.6
+   },
+   "db": -16,
+   "align": "on"
+  },
+  {
+   "s": "scratch",
+   "at": {
+    "w": "But",
+    "n": 0,
+    "off": 0
+   },
+   "db": -6,
+   "align": "on"
+  },
+  {
+   "s": "drone",
+   "at": {
+    "w": "you",
+    "n": 1,
+    "off": 0
+   },
+   "db": -14,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "nine",
+    "n": 0,
+    "off": 0
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "plane",
+   "at": {
+    "w": "parents",
+    "n": 0,
+    "off": 0
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "stamp",
+   "at": {
+    "w": "Alone",
+    "n": 0,
+    "off": 0
+   },
+   "db": -5,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "new",
+    "n": 0,
+    "off": 0
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "taunt",
+   "at": {
+    "w": "smallest",
+    "n": 0,
+    "off": 0
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "fifteen",
+    "n": 0,
+    "off": 0
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "dishes",
+   "at": {
+    "w": "wash",
+    "n": 0,
+    "off": 0
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "sizzle",
+   "at": {
+    "w": "late",
+    "n": 0,
+    "off": 0
+   },
+   "db": -15,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "thirty",
+    "n": 0,
+    "off": 0
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "forty",
+    "n": 0,
+    "off": 0
+   },
+   "db": -10,
+   "align": "on"
+  },
+  {
+   "s": "ding",
+   "at": {
+    "w": "Nvidia",
+    "n": 0,
+    "off": 0
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "heartbeat",
+   "at": {
+    "w": "thirty",
+    "n": 1,
+    "off": 0
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "fly",
+    "n": 0,
+    "off": 0
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "stamp",
+   "at": {
+    "w": "wrong",
+    "n": 0,
+    "off": 0
+   },
+   "db": -5,
+   "align": "on"
+  },
+  {
+   "s": "kaching",
+   "at": {
+    "w": "yes",
+    "n": 0,
+    "off": 0
+   },
+   "db": -7,
+   "align": "on"
+  },
+  {
+   "s": "servers",
+   "at": {
+    "w": "bet",
+    "n": 0,
+    "off": 0
+   },
+   "db": -14,
+   "align": "on"
+  },
+  {
+   "s": "riser",
+   "at": {
+    "w": "future",
+    "n": 0,
+    "off": 0
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "sting",
+   "at": {
+    "w": "AI",
+    "n": 0,
+    "off": 0
+   },
+   "db": -7,
+   "align": "hit"
+  },
+  {
+   "s": "applause",
+   "at": {
+    "w": "Today",
+    "n": 0,
+    "off": 0
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "kaching",
+   "at": {
+    "w": "five-trillion-dollar",
+    "n": 1,
+    "off": 0
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "swell",
+   "at": {
+    "w": "Nobody",
+    "n": 0,
+    "off": 0
+   },
+   "db": -8,
+   "align": "hit"
+  }
+ ]
+}

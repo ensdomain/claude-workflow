@@ -1,0 +1,340 @@
+{
+ "_doc": "Sound effects for this segment. at: seconds, or a word cue {w, n, off}. align 'on' puts the sound's onset on the cue (clicks, slams), 'hit' its loudest moment (risers, swells, whooshes, slaps). keep: trim to that many seconds (with a fade). Cues must match the film's own action times in film.ts.",
+ "events": [
+  {
+   "s": "murmur",
+   "at": 0,
+   "db": -16,
+   "align": "on",
+   "until": {
+    "w": "Six",
+    "off": -0.1
+   }
+  },
+  {
+   "s": "gavel",
+   "at": 0.42,
+   "db": -1,
+   "align": "on"
+  },
+  {
+   "s": "boom",
+   "at": 0.84,
+   "db": -5,
+   "align": "hit"
+  },
+  {
+   "s": "doors",
+   "at": {
+    "w": "You're",
+    "off": -0.45
+   },
+   "db": -4,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "You're",
+    "off": -0.3
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "paparazzi",
+   "at": {
+    "w": "Flashbulbs",
+    "off": 0.2
+   },
+   "db": -5,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "explode",
+    "off": 0.08
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "paparazzi",
+   "at": {
+    "w": "explode",
+    "off": 0.1
+   },
+   "db": -7,
+   "align": "on"
+  },
+  {
+   "s": "paparazzi",
+   "at": {
+    "w": "face",
+    "off": 0.06
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "And",
+    "off": 0.1
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "riser",
+   "at": {
+    "w": "What",
+    "off": -0.05
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "hit",
+   "at": {
+    "w": "What",
+    "off": 0.12
+   },
+   "db": -3,
+   "align": "hit"
+  },
+  {
+   "s": "heartbeat",
+   "at": {
+    "w": "know",
+    "n": 1,
+    "off": 0.35
+   },
+   "db": -3,
+   "align": "hit"
+  },
+  {
+   "s": "swell",
+   "at": {
+    "w": "Six",
+    "off": 0.0
+   },
+   "db": -7,
+   "align": "hit"
+  },
+  {
+   "s": "slap",
+   "at": {
+    "w": "affair",
+    "off": 0.2
+   },
+   "db": -5,
+   "align": "hit"
+  },
+  {
+   "s": "slap",
+   "at": {
+    "w": "Chinese",
+    "off": 0.2
+   },
+   "db": -5,
+   "align": "hit"
+  },
+  {
+   "s": "slap",
+   "at": {
+    "w": "Smuggled",
+    "off": 0.2
+   },
+   "db": -5,
+   "align": "hit"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "almost",
+    "off": 0.3
+   },
+   "db": -6,
+   "align": "hit"
+  },
+  {
+   "s": "rewind",
+   "at": {
+    "w": "we"
+   },
+   "db": -8,
+   "align": "on",
+   "keep": 2.8
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Before",
+    "n": 0,
+    "off": 0.02
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Before",
+    "n": 1,
+    "off": 0.02
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Before",
+    "n": 2,
+    "off": 0.02
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "coo",
+   "at": {
+    "w": "Before",
+    "n": 2,
+    "off": 0.45
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "swell",
+   "at": {
+    "w": "Right",
+    "off": 0.0
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "underwater",
+   "at": {
+    "w": "Right",
+    "off": 0.6
+   },
+   "db": -14,
+   "align": "hit"
+  },
+  {
+   "s": "beep",
+   "at": {
+    "w": "Right",
+    "off": 0.5
+   },
+   "db": -11,
+   "align": "on",
+   "keep": 0.35
+  },
+  {
+   "s": "beep",
+   "at": {
+    "w": "CEO"
+   },
+   "db": -11,
+   "align": "on",
+   "keep": 0.35
+  },
+  {
+   "s": "beep",
+   "at": {
+    "w": "even",
+    "n": 1,
+    "off": -0.26
+   },
+   "db": -11,
+   "align": "on",
+   "keep": 0.35
+  },
+  {
+   "s": "beep",
+   "at": {
+    "w": "baby"
+   },
+   "db": -11,
+   "align": "on",
+   "keep": 0.35
+  },
+  {
+   "s": "beep",
+   "at": {
+    "w": "sperm",
+    "off": -0.4
+   },
+   "db": -11,
+   "align": "on",
+   "keep": 0.35
+  },
+  {
+   "s": "gun",
+   "at": {
+    "w": "sperm"
+   },
+   "db": -4,
+   "align": "on"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "sperm",
+    "off": 0.02
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "crowd",
+   "at": {
+    "w": "sperm",
+    "off": 0.05
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "sperm",
+    "off": 0.75
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "race"
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "swell",
+   "at": {
+    "w": "life",
+    "off": 1.85
+   },
+   "db": -6,
+   "align": "hit"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "life",
+    "off": 2.0
+   },
+   "db": -4,
+   "align": "hit"
+  }
+ ]
+}

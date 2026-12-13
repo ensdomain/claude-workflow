@@ -1,0 +1,37 @@
+By the mid-2000s, you're winning.
+And you've found your uniform:
+the black leather jacket.
+All you have to do is keep selling gaming chips.
+Instead, in 2006, you do something that makes investors furious.
+You launch CUDA —
+software that lets scientists use your gaming chips for any kind of heavy math.
+Medicine. Physics. Weather.
+It costs a fortune.
+Year after year, it eats your profits.
+And almost nobody uses it.
+Then 2008 hits.
+The financial crisis.
+Your stock collapses by around eighty percent.
+Everyone tells you to cut CUDA.
+You don't.
+You keep building — for a future nobody else can see.
+And in 2012...
+it shows up.
+In Toronto, a small team of researchers trains a neural network called AlexNet
+on two Nvidia gaming cards.
+It crushes the world's biggest image-recognition contest.
+Not by a little. By a landslide.
+Suddenly, every AI lab on Earth realizes the same thing:
+The engine for artificial intelligence...
+already exists.
+And you own it.
+Ten years later, ChatGPT arrives — and the gold rush begins.
+Microsoft. Google. Meta. Elon Musk.
+They all line up for your chips.
+Tens of billions of dollars.
+Then hundreds of billions.
+Nvidia passes one trillion dollars.
+Then three.
+Then five.
+You're on top of the world.
+And that's exactly when the floor gives way.

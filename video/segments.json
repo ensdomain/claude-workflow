@@ -1,0 +1,29 @@
+{
+ "_doc": "The video, in order. Each segment is its own film (src/films/<seg>), voice, words, sfx.json and render (out/<seg>/final.mp4), so one part can be changed and re-rendered alone: tools/render_seg.sh <seg>, then tools/assemble.py joins them all.",
+ "segments": [
+  {
+   "seg": "coldopen_toon",
+   "comp": "ColdOpenToon"
+  },
+  {
+   "seg": "ch1",
+   "comp": "Ch1"
+  },
+  {
+   "seg": "ch2",
+   "comp": "Ch2"
+  },
+  {
+   "seg": "ch3",
+   "comp": "Ch3"
+  },
+  {
+   "seg": "ch4",
+   "comp": "Ch4"
+  },
+  {
+   "seg": "ch5",
+   "comp": "Ch5"
+  }
+ ]
+}

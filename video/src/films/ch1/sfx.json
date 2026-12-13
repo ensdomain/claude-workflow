@@ -1,0 +1,370 @@
+{
+ "_doc": "Ch1 sound effects. at: a word cue {w, n, off}; align 'on' = onset on the cue, 'hit' = loudest moment on it.",
+ "events": [
+  {
+   "s": "swell",
+   "at": {
+    "w": "You"
+   },
+   "db": -6,
+   "align": "hit"
+  },
+  {
+   "s": "coo",
+   "at": {
+    "w": "win",
+    "off": 0.4
+   },
+   "db": -10,
+   "align": "on"
+  },
+  {
+   "s": "sparkle",
+   "at": {
+    "w": "Jen-Hsun"
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Tainan",
+    "off": 0.0
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "Tainan",
+    "off": 0.3
+   },
+   "db": -10,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Your"
+   },
+   "db": -10,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "Your",
+    "n": 1
+   },
+   "db": -10,
+   "align": "hit"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 0.0
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 0.36
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 0.72
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 1.08
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 1.44
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 1.7999999999999998
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 2.16
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 2.52
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 2.88
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "pop",
+   "at": {
+    "w": "ten",
+    "off": 3.2399999999999998
+   },
+   "db": -13,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "She's"
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "plane",
+   "at": {
+    "w": "When",
+    "off": 0.2
+   },
+   "db": -12,
+   "align": "on"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "unrest"
+   },
+   "db": -9,
+   "align": "hit"
+  },
+  {
+   "s": "heartbeat",
+   "at": {
+    "w": "parents",
+    "off": 0.2
+   },
+   "db": -6,
+   "align": "hit"
+  },
+  {
+   "s": "plane",
+   "at": {
+    "w": "They'll",
+    "off": 0.3
+   },
+   "db": -11,
+   "align": "on"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "Alone"
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "plane",
+   "at": {
+    "w": "You're",
+    "n": 1
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "rain",
+   "at": {
+    "w": "uncle",
+    "off": -0.5
+   },
+   "db": -14,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "He",
+    "n": 1
+   },
+   "db": -10,
+   "align": "hit"
+  },
+  {
+   "s": "sparkle",
+   "at": {
+    "w": "The"
+   },
+   "db": -10,
+   "align": "on"
+  },
+  {
+   "s": "scratch",
+   "at": {
+    "w": "It",
+    "n": 1,
+    "off": -0.05
+   },
+   "db": -4,
+   "align": "on"
+  },
+  {
+   "s": "crickets",
+   "at": {
+    "w": "On"
+   },
+   "db": -14,
+   "align": "on"
+  },
+  {
+   "s": "heartbeat",
+   "at": {
+    "w": "knife"
+   },
+   "db": -5,
+   "align": "hit"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "You're",
+    "n": 2
+   },
+   "db": -8,
+   "align": "hit"
+  },
+  {
+   "s": "taunt",
+   "at": {
+    "w": "Older",
+    "off": 0.4
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "And"
+   },
+   "db": -10,
+   "align": "hit"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "So"
+   },
+   "db": -11,
+   "align": "hit"
+  },
+  {
+   "s": "crickets",
+   "at": {
+    "w": "A"
+   },
+   "db": -16,
+   "align": "on"
+  },
+  {
+   "s": "swell",
+   "at": {
+    "w": "run"
+   },
+   "db": -6,
+   "align": "hit"
+  },
+  {
+   "s": "flip",
+   "at": {
+    "w": "trade"
+   },
+   "db": -7,
+   "align": "on"
+  },
+  {
+   "s": "flip",
+   "at": {
+    "w": "trade",
+    "off": 0.24
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "flip",
+   "at": {
+    "w": "trade",
+    "off": 0.48
+   },
+   "db": -8,
+   "align": "on"
+  },
+  {
+   "s": "sparkle",
+   "at": {
+    "w": "trade",
+    "off": 0.6
+   },
+   "db": -9,
+   "align": "on"
+  },
+  {
+   "s": "whoosh",
+   "at": {
+    "w": "It's",
+    "n": 1
+   },
+   "db": -7,
+   "align": "hit"
+  },
+  {
+   "s": "boom",
+   "at": {
+    "w": "diner",
+    "off": 0.1
+   },
+   "db": -8,
+   "align": "hit"
+  }
+ ]
+}

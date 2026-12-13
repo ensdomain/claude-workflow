@@ -1,0 +1,38 @@
+Your first chip is called the NV1.
+You bet everything on a clever technique called quadratic texture mapping.
+Then Microsoft releases DirectX —
+and the whole industry goes with triangles.
+Overnight, your chip is built for a world that doesn't exist.
+Stores start shipping the cards back.
+By 1996, Nvidia has about thirty days of cash left.
+Thirty days.
+Your last lifeline is a contract with Sega to build the graphics chip for its next console.
+But there's a problem.
+Your technology is wrong.
+And you know it.
+Most CEOs would keep quiet, cash the checks, and pray.
+You fly to Japan instead.
+You sit across from Sega's leadership, and you tell them the truth:
+"Our technology is the wrong one. Cancel the contract...
+but please — pay us anyway. Or we're finished."
+It's the craziest request of your life.
+And Sega says yes.
+Five million dollars.
+It buys you exactly one more shot.
+You fly home and do the hardest thing a founder can do.
+You lay off more than half your company.
+A hundred people... becomes about forty.
+Then you bet everything on one chip.
+The RIVA 128.
+There's no time and no money to build test chips the normal way.
+So you buy a machine that simulates the chip in software — and you test it there.
+When the RIVA 128 launches in 1997, you're almost out of money again.
+It works.
+It's one of the fastest graphics chips on the market.
+You sell about a million of them in four months.
+Nvidia lives.
+Two years later, you launch the GeForce 256,
+and you give it a name the world has never heard:
+The GPU.
+You've just survived the closest call of your career.
+Or so you think.
