@@ -34,4 +34,4 @@ Claude keeps notes between chats in `~/.claude/projects/<project>/memory/`.
 5. "Done" means checked. If something was skipped, Claude says so (rule 12).
 
 ## Videos
-See `video/README.md`.
+See `bornrich-engine/README.md`.

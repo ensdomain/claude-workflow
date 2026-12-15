@@ -1,6 +1,14 @@
-- [Verify real success](verify-real-success.md) — "done" = checked outcome, not a status flag/receipt/exit code
-- [Approve before expensive](approve-before-expensive.md) — still/mockup/plan first, then render/deploy
-- [Honest claims](honest-claims.md) — no overclaiming; name what's still weak, with evidence
-- [Secrets never in chat](secrets-never-in-chat.md) — keys only in .env; scan before push; rotate pasted keys
-- [Move forward](move-forward.md) — don't rework approved parts unless asked
-- [No AI slop art](no-ai-slop-art.md) — code-drawn consistent cast; no glow
+- [approve-before-expensive](approve-before-expensive.md) — Get approval on a cheap preview (still, mockup, plan) before the expensive step (animating, rendering, deployi
+- [characters-sit-properly](characters-sit-properly.md) — Seated characters must use the rig's real sit mode, never a standing rig hidden behind furniture; layout overl
+- [distinct-face-shapes](distinct-face-shapes.md) — Every historical character needs their own head shape built from the portraits; never the default round toon h
+- [engine-and-video-folders](engine-and-video-folders.md) — bornrich-engine holds all code and keeps learning; each video gets its own outputs-only folder next to it
+- [framing-upper-body](framing-upper-body.md) — Standing rule — most shots upper body close to camera (chest/belly cut); seated never show knees/legs; full bo
+- [honest-claims](honest-claims.md) — Don't overclaim quality or results; compare honestly and name the remaining gaps
+- [look-and-art](look-and-art.md) — Video look rules: everything drawn in code, consistent cast, no glow, no AI character art, sharp text
+- [look-warm-not-dark](look-warm-not-dark.md) — BornRich look — user preferred the bright warm Venice grade over a darker split-tone/backlit "cinematic" ver
+- [move-forward](move-forward.md) — Don't rework finished parts unless asked; make each new part better than the last
+- [no-premade-assets](no-premade-assets.md) — User rejected free premade asset libraries (Openclipart CC0) for BornRich videos; draw all props/sets in code
+- [references-are-inspiration](references-are-inspiration.md) — Reference videos/screenshots the user shares are inspiration resources only; always build our own originals
+- [secrets-never-in-chat](secrets-never-in-chat.md) — API keys and passwords live only in .env files; never in chat, memory, commits or logs
+- [skill-keeps-learning](skill-keeps-learning.md) — User wants the style-short skill to keep evolving with our real workflow; update its production.md after every
+- [verify-real-success](verify-real-success.md) — "Done" means checked against the real result, never a status flag, a receipt, or "it ran"

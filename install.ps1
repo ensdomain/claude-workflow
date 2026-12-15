@@ -5,10 +5,15 @@ foreach ($f in "CLAUDE.md","settings.json") {
   if (Test-Path "$C\$f") { Copy-Item "$C\$f" "$C\$f.bak" -Force; Write-Host "Backed up existing $f to $f.bak" }
   Copy-Item "claude\$f" "$C\$f" -Force
 }
-foreach ($s in "reverse-video","style-short") {
-  if (-not (Test-Path "$C\skills\$s")) { git clone "https://github.com/kelano86/$s" "$C\skills\$s" }
+# reverse-video: original skill. style-short: OUR enhanced version from this repo (BornRich engine, production playbook)
+if (-not (Test-Path "$C\skills\reverse-video")) { git clone "https://github.com/kelano86/reverse-video" "$C\skills\reverse-video" }
+$ss = "$C\skills\style-short"
+if (Test-Path $ss) {
+  # back up OUTSIDE skills\, or Claude Code would load the old copy as a second style-short
+  $bak = "$C\skill-backups\style-short-" + (Get-Date -Format yyyyMMddHHmmss)
+  New-Item -ItemType Directory -Force "$C\skill-backups" | Out-Null; Move-Item $ss $bak; Write-Host "Old style-short moved to $bak"
 }
-Write-Host "Done. Restart Claude Code."
+Copy-Item -Recurse "skills\style-short" $ss
 
 # Starter memory: copy into the memory folder of each project folder she works in
 $proj = Read-Host "Your main work folder for Claude (e.g. D:\Projects), or press Enter to skip"
@@ -26,3 +31,4 @@ if ($proj) {
   }
   Write-Host "Starter memory installed in $mem"
 }
+Write-Host "Done. Restart Claude Code."
